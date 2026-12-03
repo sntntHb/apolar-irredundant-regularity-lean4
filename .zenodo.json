@@ -1,0 +1,22 @@
+{
+  "title": "Unbounded Regularity of Irredundant Apolar Schemes: Complete Resolution of ARXP-30028 Problem 5",
+  "description": "Complete resolution of Part 1, Section 1.2, Problem 5 from Gesmundo (ed.), 'Geometry of Tensors: Open problems and research directions' (arXiv:2304.10570v1, 2023), asking for the maximum possible Castelnuovo-Mumford regularity reg(X) of an irredundant 0-dimensional scheme X apolar to a homogeneous degree-d form f in S^d V. Proves a complete dichotomy across all dim(V) >= 1 and d >= 1: for dim(V) = 1, max reg(S/I_X) = 0; for dim(V) = 2 (binary forms on P^1), max reg(S/I_X) = d (max reg(I_X) = d + 1), attained sharply by V(d_0^{d+1}) apolar to x_0^d; and for every dim(V) >= 3 (P^n, n >= 2), there is no finite maximum (sup reg(X) = +infinity), even when X is restricted to curvilinear smoothable local Gorenstein schemes via X_{d,k} = V(y_1 - y_2^k, y_2^{dk+1}, y_3, ..., y_n) with exact reg(S/I) = d + k - 2, and even when f is restricted to smooth Fermat forms via X_{d,k}^{(n)} with exact reg(S/I) = k - 1. Formalized in pure Lean 4 (v4.36.0) core (zero external imports, standard axioms only) and verified in pure Python.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "keywords": [
+    "apolarity",
+    "Castelnuovo-Mumford regularity",
+    "irredundant apolar schemes",
+    "Gorenstein schemes",
+    "cactus rank",
+    "geometry of tensors",
+    "Lean 4"
+  ],
+  "notes": "Standalone Lean 4 (v4.36.0) core formalization (zero external imports) and pure-stdlib exact verifier for ARXP-30028 Part 1 Section 1.2 Problem 5."
+}

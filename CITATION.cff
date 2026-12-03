@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or proof, please cite it as below."
+title: "Unbounded Regularity of Irredundant Apolar Schemes: Complete Resolution of ARXP-30028 Problem 5"
+type: software
+authors:
+  - alias: sntntHb
+    name-particle: ""
+    family-names: sntntHb
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/sntntHb/apolar-irredundant-regularity-lean4"
+url: "https://github.com/sntntHb/apolar-irredundant-regularity-lean4"
+keywords:
+  - apolarity
+  - Castelnuovo-Mumford regularity
+  - irredundant apolar schemes
+  - geometry of tensors
+  - Lean 4
