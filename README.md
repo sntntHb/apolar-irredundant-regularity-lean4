@@ -1,5 +1,7 @@
 # Unbounded Regularity of Irredundant Apolar Schemes: Complete Resolution of `ARXP-30028` Problem 5
 
+[![Verify Lean 4](https://github.com/sntntHb/apolar-irredundant-regularity-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/apolar-irredundant-regularity-lean4/actions/workflows/verify.yml)
+
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4134](https://img.shields.io/badge/unsolved--science-PR%20%234134-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4134)
