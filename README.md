@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR #4134](https://img.shields.io/badge/unsolved--science-PR%20%234134-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4134)
 
 This repository resolves **Part 1, Section 1.2, Problem 5** from *Geometry of Tensors: Open problems and research directions* ([arXiv:2304.10570v1](https://arxiv.org/abs/2304.10570v1), 2023):
 
